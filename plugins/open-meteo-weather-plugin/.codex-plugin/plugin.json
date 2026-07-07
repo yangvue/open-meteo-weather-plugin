@@ -1,27 +1,29 @@
 {
   "name": "open-meteo-weather-plugin",
-  "version": "0.1.0",
-  "description": "Bundle the Open-Meteo weather MCP server and a skill that routes weather questions to it.",
+  "version": "0.2.0",
+  "description": "Weather life agent that uses the Open-Meteo MCP server to answer weather, clothing, umbrella, sports and travel questions.",
   "author": {
     "name": "yangxiaoxing"
   },
-  "homepage": "https://github.com/yangvue/my-weather-server-0706",
-  "repository": "https://github.com/yangvue/my-weather-server-0706",
+  "homepage": "https://github.com/yangvue/open-meteo-weather-plugin",
+  "repository": "https://github.com/yangvue/open-meteo-weather-plugin",
   "license": "MIT",
-  "keywords": ["weather", "mcp", "skill", "open-meteo", "codex"],
+  "keywords": ["weather", "agent", "mcp", "skill", "open-meteo", "codex"],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Open Meteo Weather",
-    "shortDescription": "Use your weather MCP and skill together in Codex.",
-    "longDescription": "This plugin installs a weather skill and an MCP server configuration so weather questions are routed to open-meteo-mcp-weather-server automatically.",
+    "displayName": "Weather Life Agent",
+    "shortDescription": "Ask weather-based life, clothing, umbrella, sports and travel questions directly.",
+    "longDescription": "This plugin installs a weather life agent skill and an MCP server configuration. It uses open-meteo-mcp-weather-server to fetch real weather, then gives practical clothing, umbrella, sports, commuting and travel advice.",
     "developerName": "yangxiaoxing",
     "category": "Productivity",
     "capabilities": ["Read"],
     "defaultPrompt": [
       "上海天气怎么样",
-      "帮我查一下宁波现在温度",
-      "今天杭州会下雨吗"
+      "上海今天适合跑步吗",
+      "杭州今天要带伞吗",
+      "宁波今天穿什么",
+      "下午去上海外滩玩要注意什么"
     ]
   }
 }
