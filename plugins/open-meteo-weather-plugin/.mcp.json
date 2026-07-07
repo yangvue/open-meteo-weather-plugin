@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "open-meteo-mcp-weather-server": {
+      "command": "npx",
+      "args": [
+        "--cache",
+        "/private/tmp/open-meteo-npm-cache",
+        "-y",
+        "open-meteo-mcp-weather-server"
+      ]
+    }
+  }
+}

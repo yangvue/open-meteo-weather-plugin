@@ -1,0 +1,27 @@
+{
+  "name": "open-meteo-weather-plugin",
+  "version": "0.1.0",
+  "description": "Bundle the Open-Meteo weather MCP server and a skill that routes weather questions to it.",
+  "author": {
+    "name": "yangxiaoxing"
+  },
+  "homepage": "https://github.com/yangvue/my-weather-server-0706",
+  "repository": "https://github.com/yangvue/my-weather-server-0706",
+  "license": "MIT",
+  "keywords": ["weather", "mcp", "skill", "open-meteo", "codex"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Open Meteo Weather",
+    "shortDescription": "Use your weather MCP and skill together in Codex.",
+    "longDescription": "This plugin installs a weather skill and an MCP server configuration so weather questions are routed to open-meteo-mcp-weather-server automatically.",
+    "developerName": "yangxiaoxing",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": [
+      "上海天气怎么样",
+      "帮我查一下宁波现在温度",
+      "今天杭州会下雨吗"
+    ]
+  }
+}
